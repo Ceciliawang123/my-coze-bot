@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="zh">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>制造业班组长AI教练</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+flex-direction:column;
+font-family:Arial, Helvetica, sans-serif;
+background:#f2f4f7;
+}
+
+header{
+height:60px;
+background:#1f4e79;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+font-weight:bold;
+}
+
+#main{
+flex:1;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+#chat-container{
+width:420px;
+height:720px;
+background:white;
+border-radius:12px;
+box-shadow:0 10px 35px rgba(0,0,0,0.2);
+overflow:hidden;
+}
+
+footer{
+height:40px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:12px;
+background:#f0f2f5;
+color:#666;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+制造业班组长AI教练
+</header>
+
+<div id="main">
+<div id="chat-container"></div>
+</div>
+
+<footer>
+AI Coach for Manufacturing Team Leaders
+</footer>
+
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+
+<script>
+
+const chat = new CozeWebSDK.WebChatClient({
+
+config:{
+bot_id:"7581380122176077860"
+},
+
+mountPoint:document.getElementById("chat-container"),
+
+componentProps:{
+title:"班组长AI教练"
+},
+
+auth:{
+type:"token",
+token:"pat_Vr5eXwU6rXcH5kVZw73xuKIW8iFWuBbBdtvpIlW94eVh1QxpXYIWaJqYlxxQQf0B",
+
+onRefreshToken(){
+return "pat_Vr5eXwU6rXcH5kVZw73xuKIW8iFWuBbBdtvpIlW94eVh1QxpXYIWaJqYlxxQQf0B"
+}
+
+}
+
+})
+
+</script>
+
+</body>
+</html>
